@@ -1,0 +1,19 @@
+:root { --gruen: #053a38; --rot: #fe3a3a; --text: #1c1c1e; --grau: #6b6b70; --flaeche: #f2f2f7; --karte: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  :root { --gruen: #e6f2f0; --rot: #ff5c5a; --text: #f2f2f7; --grau: #a1a1a6; --flaeche: #000000; --karte: #1c1c1e; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--flaeche); }
+main { max-width: 34rem; margin: 0 auto; padding: 2rem 1rem; }
+h1 { margin: 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; }
+.pflege { color: var(--gruen); } .topf { color: var(--rot); }
+.untertitel { margin: 0 0 1.5rem; color: var(--grau); }
+section { background: var(--karte); border-radius: 16px; padding: 1.25rem; }
+.datei { display: block; margin: 1rem 0 0.5rem; padding: 1rem; border: 2px dashed var(--grau); border-radius: 12px; text-align: center; cursor: pointer; }
+.datei input { display: block; margin: 0 auto 0.5rem; max-width: 100%; }
+.hinweis { color: var(--grau); font-size: 0.9rem; min-height: 1.3em; }
+button { width: 100%; padding: 0.9rem; border: 0; border-radius: 12px; font: inherit; font-weight: 600; color: #fff; background: #0b6e63; cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+#meldung { margin-top: 1rem; font-weight: 600; }
+#meldung.fehler { color: var(--rot); }
+footer { margin-top: 2rem; color: var(--grau); font-size: 0.85rem; }

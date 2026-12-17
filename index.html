@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://ojopsqqxgemjarsvecgy.supabase.co; base-uri 'none'; form-action 'none'">
+  <title>Rechnung an PflegeTopf senden</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <main>
+    <h1><span class="pflege">Pflege</span><span class="topf">Topf</span></h1>
+    <p class="untertitel">Rechnung sicher übermitteln</p>
+
+    <section id="formular" hidden>
+      <p>Ihr Kunde bzw. Ihre Kundin hat Sie gebeten, Rechnungen hier hochzuladen. Die Datei wird in Ihrem Browser verschlüsselt; lesen kann sie nur die App PflegeTopf der Person, die Ihnen diesen Link gegeben hat.</p>
+      <label class="datei">
+        <input id="datei" type="file" accept="application/pdf,image/jpeg,image/png">
+        <span>PDF, JPG oder PNG auswählen (höchstens 10 MB)</span>
+      </label>
+      <p id="auswahl" class="hinweis"></p>
+      <button id="senden" disabled>Verschlüsselt senden</button>
+    </section>
+
+    <p id="meldung" role="status" aria-live="polite"></p>
+
+    <footer>
+      <p>Es werden keine Cookies gesetzt und keine Daten an Dritte übertragen. Der Server speichert nur die verschlüsselte Datei, bis die App sie abholt.</p>
+    </footer>
+  </main>
+  <script type="module" src="seite.js"></script>
+</body>
+</html>
